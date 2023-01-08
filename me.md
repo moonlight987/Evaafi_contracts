@@ -1,32 +1,36 @@
-# <!-- Proposal name --> Init the TON Footsteps workflow 
+# FLOW protocol - privacy on ton via zkSNARKs
 
 ## Summary
-<!-- Short description of a proposal -->
-This proposal describes what we need to launch a workflow of the TON Footsteps.
+Flow - it is dapp solution that will make private transactions on ton possible by using zero knowlage (zkSNARK).
 
 ## [Context]
-<!-- Optional information required for understanding the suggested footstep -->
-* We want to suggest a public list of the projects and/or actions, which can be taken to improve TON Ecosystem.
+i already have research and smartcontract that done nearly on 25%
+(CTRLC CLTRLV from old issue in ton footstep)
 
 ## Goals
-<!-- Main goals of a proposal -->
-* Provide a workflow to improve the TON ecosystem (articles, docs, tutorials, tools, etc.) by the community
-* Make the proposal process simple, efficient and transparent
+* provide ability to make private transactions on TON blockchain 
 
 ## Deliverables
-<!-- What needs to be delivered -->
-* The list of the TON Footsteps
-* Template of a proposal
-* Instruction: How to propose a task
-* Instruction: How to complete a task from the TON Footsteps list
+* impliment custom flow smartcontract for storign tons and orders
+* impliment frontend part of project
+* impliment relayer part (about relayers you can read here:)
+* launch project on testnet via ton domains & ton storage (for site hosting)
+* add jettons support
 
 ## Definition of Done
-<!-- Acceptance criteria, which have to be met to consider the footstep complete -->
-[ ] Repository created
-
-[ ] Text files submitted
+[ ] smartcontract impliment and tested
+[ ] testnet launch
+[ ] dapp on ton mainnet that allows everybody to make private transactions 
 
 ## Reward
 <!-- Suggested reward -->
 * Standard TON Footstep NFT
-* Honor
+* Honor & community respect 
+* Marketing help 
+* Audits (or some sort of dev help in terms of reviewing codebase)
+* Dvelopment reward (grants / footstep reward)
+* * $3k in ton for smartcontract implimentation
+* * $7k in ton for testnet launch (site has been developed & hosted in TON network & connected to contract)
+* * $15k in ton for mainnet launch & audits 
+
+im flexible, so everything is dicussibl
