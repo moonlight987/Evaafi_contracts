@@ -37,7 +37,5 @@ Install environment https://ton.org/docs/develop/smart-contracts/environment/ins
 - `yarn deploy:testnet` - will deploy SC to testnet
 
 
-## Contacts 
-If you want to contribute or found a bug, write here on telegram please -  https://t.me/sepezho 
 
 
